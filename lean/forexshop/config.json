@@ -1,0 +1,9 @@
+{
+    "algorithm-language": "CSharp",
+    "algorithm-type-name": "ForexShopAlgorithm",
+    "algorithm-location": "forexshop.dll",
+    "parameters": {},
+    "description": "ForexShop multi-strategy FX on OANDA, M15",
+    "cloud-id": null,
+    "local-id": 0
+}

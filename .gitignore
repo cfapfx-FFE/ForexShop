@@ -1,0 +1,29 @@
+# --- C# / .NET build artifacts ---
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# --- LEAN local data & run outputs (regenerated locally) ---
+lean/data/
+lean/storage/
+lean/reports/
+lean/forexshop/backtests/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Local agent / tooling configs ---
+.claude/

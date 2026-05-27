@@ -1,0 +1,3 @@
+/forex/oanda/minute/eurusd/20140516_quote.zip
+/alternative/interest-rate/usa/interest-rate.csv
+/equity/usa/daily/spy.zip

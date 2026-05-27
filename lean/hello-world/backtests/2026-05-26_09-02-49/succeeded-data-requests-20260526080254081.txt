@@ -1,0 +1,14 @@
+/forex/oanda/minute/eurusd/20140504_quote.zip
+/forex/oanda/minute/eurusd/20140505_quote.zip
+/forex/oanda/minute/eurusd/20140504_quote.zip
+/forex/oanda/minute/eurusd/20140505_quote.zip
+/forex/oanda/hour/eurusd.zip
+/forex/oanda/minute/eurusd/20140506_quote.zip
+/forex/oanda/minute/eurusd/20140507_quote.zip
+/forex/oanda/minute/eurusd/20140508_quote.zip
+/forex/oanda/minute/eurusd/20140509_quote.zip
+/forex/oanda/minute/eurusd/20140511_quote.zip
+/forex/oanda/minute/eurusd/20140512_quote.zip
+/forex/oanda/minute/eurusd/20140513_quote.zip
+/forex/oanda/minute/eurusd/20140514_quote.zip
+/forex/oanda/minute/eurusd/20140515_quote.zip
